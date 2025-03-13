@@ -20,7 +20,7 @@
     },
     "dependencies": {
         "canvas": "^2.4.0",
-        "canvg": "^1.5.3",
+        "canvg": "^4.0.3",
         "d3-geo": "^1.9.0",
         "firebase": "^4.6.2",
         "gh-pages": "^1.2.0",
