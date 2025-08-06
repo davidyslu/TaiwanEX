@@ -25,7 +25,7 @@
         "firebase": "^4.6.2",
         "gh-pages": "^1.2.0",
         "react": "^16.1.1",
-        "react-scripts": "^1.1.4",
+        "react-scripts": "^5.0.1",
         "save-canvas-to-image": "^0.1.1",
         "topojson-client": "^3.0.0",
         "xmlserializer": "^0.6.1"
