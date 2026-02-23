@@ -22,10 +22,10 @@
         "canvas": "^2.4.0",
         "canvg": "^1.5.3",
         "d3-geo": "^1.9.0",
-        "firebase": "^4.6.2",
+        "firebase": "^4.13.1",
         "gh-pages": "^1.2.0",
         "react": "^16.1.1",
-        "react-scripts": "^1.1.4",
+        "react-scripts": "^5.0.1",
         "save-canvas-to-image": "^0.1.1",
         "topojson-client": "^3.0.0",
         "xmlserializer": "^0.6.1"
